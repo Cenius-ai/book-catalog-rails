@@ -1,0 +1,10 @@
+<%= link_to "← Back to all books", books_path, class: "book-detail__back" %>
+
+<article class="book-detail__header">
+  <h1 class="book-detail__title"><%= @book.title %></h1>
+  <p class="book-detail__author">by <%= @book.author %></p>
+</article>
+
+<div class="card">
+  <p class="book-detail__description"><%= @book.description %></p>
+</div>

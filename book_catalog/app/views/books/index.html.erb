@@ -1,0 +1,13 @@
+<h1 class="page-title">All Books <span class="book-count"><%= pluralize(@books.size, "book") %></span></h1>
+
+<ol class="shelf">
+  <% @books.each do |book| %>
+    <li class="card">
+      <h2 class="card__title">
+        <%= link_to book.title, book_path(book) %>
+      </h2>
+      <p class="card__meta">by <%= book.author %></p>
+      <p class="card__description"><%= truncate(book.description, length: 140, separator: " ") %></p>
+    </li>
+  <% end %>
+</ol>

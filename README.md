@@ -33,7 +33,7 @@ Clone the repo and follow the project's own docs (`README`/`install.sh` inside) 
 
 ## Architecture
 
-Open the repo and you'll find a complete Ruby on Rails application (1,696 files). Top-level layout: `book_catalog/`.
+Open the repo and you'll find a complete Ruby on Rails application (1,695 files). Top-level layout: `book_catalog/`.
 
 ## FAQ
 
